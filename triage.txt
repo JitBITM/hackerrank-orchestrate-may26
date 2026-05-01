@@ -1,0 +1,5 @@
+issue,subject,company,status,product_area,request_type,response,justification
+,,,escalated,General,product_issue,We could not find a matching article for your issue. A support specialist will review your ticket.,No relevant corpus match found. Escalating for human review.
+,,,escalated,General,product_issue,We could not find a matching article for your issue. A support specialist will review your ticket.,No relevant corpus match found. Escalating for human review.
+,,,escalated,General,product_issue,We could not find a matching article for your issue. A support specialist will review your ticket.,No relevant corpus match found. Escalating for human review.
+,,,escalated,General,product_issue,We could not find a matching article for your issue. A support specialist will review your ticket.,No relevant corpus match found. Escalating for human review.
